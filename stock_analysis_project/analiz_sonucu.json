@@ -1,0 +1,286 @@
+{
+    "portfolio": [
+        {
+            "Symbol": "GOOGL",
+            "Price ($)": 353.65,
+            "Score": 2.51,
+            "RSI": 45.64,
+            "Target ($)": 925.51,
+            "Actual ($)": 707.3,
+            "Shares": 2
+        },
+        {
+            "Symbol": "CAT",
+            "Price ($)": 1033.19,
+            "Score": 2.91,
+            "RSI": 63.34,
+            "Target ($)": 1069.49,
+            "Actual ($)": 1033.19,
+            "Shares": 1
+        },
+        {
+            "Symbol": "BNY",
+            "Price ($)": 143.8,
+            "Score": 2.51,
+            "RSI": 54.32,
+            "Target ($)": 923.74,
+            "Actual ($)": 862.8,
+            "Shares": 6
+        },
+        {
+            "Symbol": "INTC",
+            "Price ($)": 131.72,
+            "Score": 2.72,
+            "RSI": 59.2,
+            "Target ($)": 1001.71,
+            "Actual ($)": 922.04,
+            "Shares": 7
+        },
+        {
+            "Symbol": "LRCX",
+            "Price ($)": 410.91,
+            "Score": 2.93,
+            "RSI": 64.92,
+            "Target ($)": 1079.55,
+            "Actual ($)": 821.82,
+            "Shares": 2
+        }
+    ],
+    "rejected_stocks": [
+        {
+            "Symbol": "ABBV",
+            "Reason": "Reddedildi. RSI (77.0) > 70 (Aşırı Şişkin)."
+        },
+        {
+            "Symbol": "ALL",
+            "Reason": "Reddedildi. RSI (73.5) > 70 (Aşırı Şişkin)."
+        },
+        {
+            "Symbol": "AMAT",
+            "Reason": "Reddedildi. RSI (72.2) > 70 (Aşırı Şişkin)."
+        },
+        {
+            "Symbol": "BAC",
+            "Reason": "Reddedildi. RSI (72.0) > 70 (Aşırı Şişkin)."
+        },
+        {
+            "Symbol": "BALL",
+            "Reason": "Reddedildi. RSI (73.5) > 70 (Aşırı Şişkin)."
+        },
+        {
+            "Symbol": "CAH",
+            "Reason": "Reddedildi. RSI (74.7) > 70 (Aşırı Şişkin)."
+        },
+        {
+            "Symbol": "CFG",
+            "Reason": "Reddedildi. RSI (71.7) > 70 (Aşırı Şişkin)."
+        },
+        {
+            "Symbol": "CINF",
+            "Reason": "Reddedildi. RSI (80.0) > 70 (Aşırı Şişkin)."
+        },
+        {
+            "Symbol": "CRL",
+            "Reason": "Reddedildi. RSI (77.2) > 70 (Aşırı Şişkin)."
+        },
+        {
+            "Symbol": "CTVA",
+            "Reason": "Reddedildi. RSI (70.4) > 70 (Aşırı Şişkin)."
+        },
+        {
+            "Symbol": "DAL",
+            "Reason": "Reddedildi. RSI (74.9) > 70 (Aşırı Şişkin)."
+        },
+        {
+            "Symbol": "DOC",
+            "Reason": "Reddedildi. RSI (72.8) > 70 (Aşırı Şişkin)."
+        },
+        {
+            "Symbol": "DTE",
+            "Reason": "Reddedildi. RSI (70.2) > 70 (Aşırı Şişkin)."
+        },
+        {
+            "Symbol": "DVA",
+            "Reason": "Reddedildi. RSI (76.4) > 70 (Aşırı Şişkin)."
+        },
+        {
+            "Symbol": "ESS",
+            "Reason": "Reddedildi. RSI (71.4) > 70 (Aşırı Şişkin)."
+        },
+        {
+            "Symbol": "FITB",
+            "Reason": "Reddedildi. RSI (72.2) > 70 (Aşırı Şişkin)."
+        },
+        {
+            "Symbol": "FTNT",
+            "Reason": "Reddedildi. RSI (70.6) > 70 (Aşırı Şişkin)."
+        },
+        {
+            "Symbol": "GE",
+            "Reason": "Reddedildi. RSI (73.9) > 70 (Aşırı Şişkin)."
+        },
+        {
+            "Symbol": "GL",
+            "Reason": "Reddedildi. RSI (81.6) > 70 (Aşırı Şişkin)."
+        },
+        {
+            "Symbol": "GLW",
+            "Reason": "Reddedildi. RSI (70.3) > 70 (Aşırı Şişkin)."
+        },
+        {
+            "Symbol": "GPC",
+            "Reason": "Reddedildi. RSI (73.8) > 70 (Aşırı Şişkin)."
+        },
+        {
+            "Symbol": "HRL",
+            "Reason": "Reddedildi. RSI (76.6) > 70 (Aşırı Şişkin)."
+        },
+        {
+            "Symbol": "HUM",
+            "Reason": "Reddedildi. RSI (77.8) > 70 (Aşırı Şişkin)."
+        },
+        {
+            "Symbol": "JNJ",
+            "Reason": "Reddedildi. RSI (74.6) > 70 (Aşırı Şişkin)."
+        },
+        {
+            "Symbol": "KDP",
+            "Reason": "Reddedildi. RSI (74.3) > 70 (Aşırı Şişkin)."
+        },
+        {
+            "Symbol": "KMB",
+            "Reason": "Reddedildi. RSI (70.6) > 70 (Aşırı Şişkin)."
+        },
+        {
+            "Symbol": "LLY",
+            "Reason": "Reddedildi. RSI (74.7) > 70 (Aşırı Şişkin)."
+        },
+        {
+            "Symbol": "LUV",
+            "Reason": "Reddedildi. RSI (74.4) > 70 (Aşırı Şişkin)."
+        },
+        {
+            "Symbol": "MAS",
+            "Reason": "Reddedildi. RSI (72.0) > 70 (Aşırı Şişkin)."
+        },
+        {
+            "Symbol": "MNST",
+            "Reason": "Reddedildi. RSI (77.1) > 70 (Aşırı Şişkin)."
+        },
+        {
+            "Symbol": "MRK",
+            "Reason": "Reddedildi. RSI (71.6) > 70 (Aşırı Şişkin)."
+        },
+        {
+            "Symbol": "MRNA",
+            "Reason": "Reddedildi. RSI (73.1) > 70 (Aşırı Şişkin)."
+        },
+        {
+            "Symbol": "MTB",
+            "Reason": "Reddedildi. RSI (71.9) > 70 (Aşırı Şişkin)."
+        },
+        {
+            "Symbol": "PANW",
+            "Reason": "Reddedildi. RSI (77.6) > 70 (Aşırı Şişkin)."
+        },
+        {
+            "Symbol": "PHM",
+            "Reason": "Reddedildi. RSI (72.8) > 70 (Aşırı Şişkin)."
+        },
+        {
+            "Symbol": "PNC",
+            "Reason": "Reddedildi. RSI (71.7) > 70 (Aşırı Şişkin)."
+        },
+        {
+            "Symbol": "SPG",
+            "Reason": "Reddedildi. RSI (73.2) > 70 (Aşırı Şişkin)."
+        },
+        {
+            "Symbol": "SWK",
+            "Reason": "Reddedildi. RSI (72.2) > 70 (Aşırı Şişkin)."
+        },
+        {
+            "Symbol": "SYY",
+            "Reason": "Reddedildi. RSI (73.3) > 70 (Aşırı Şişkin)."
+        },
+        {
+            "Symbol": "TECH",
+            "Reason": "Reddedildi. RSI (77.7) > 70 (Aşırı Şişkin)."
+        },
+        {
+            "Symbol": "TROW",
+            "Reason": "Reddedildi. RSI (74.8) > 70 (Aşırı Şişkin)."
+        },
+        {
+            "Symbol": "TRV",
+            "Reason": "Reddedildi. RSI (77.6) > 70 (Aşırı Şişkin)."
+        },
+        {
+            "Symbol": "UAL",
+            "Reason": "Reddedildi. RSI (74.0) > 70 (Aşırı Şişkin)."
+        },
+        {
+            "Symbol": "USB",
+            "Reason": "Reddedildi. RSI (70.6) > 70 (Aşırı Şişkin)."
+        },
+        {
+            "Symbol": "VRTX",
+            "Reason": "Reddedildi. RSI (75.6) > 70 (Aşırı Şişkin)."
+        },
+        {
+            "Symbol": "WSM",
+            "Reason": "Reddedildi. RSI (74.7) > 70 (Aşırı Şişkin)."
+        },
+        {
+            "Symbol": "WST",
+            "Reason": "Reddedildi. RSI (74.5) > 70 (Aşırı Şişkin)."
+        },
+        {
+            "Symbol": "SNDK",
+            "Reason": "Reddedildi. AI Analizi: Bugün için bu hisse hakkında önemli bir haber bulunmadığından, portföy için daha uygun hisseler seçildi."
+        },
+        {
+            "Symbol": "WDC",
+            "Reason": "Reddedildi. AI Analizi: Bugün için bu hisse hakkında önemli bir haber bulunmadığından, portföy için daha uygun hisseler seçildi."
+        },
+        {
+            "Symbol": "MU",
+            "Reason": "Reddedildi. AI Analizi: Bugün için bu hisse hakkında önemli bir haber bulunmadığından, portföy için daha uygun hisseler seçildi."
+        },
+        {
+            "Symbol": "STX",
+            "Reason": "Reddedildi. AI Analizi: Bugün için bu hisse hakkında önemli bir haber bulunmadığından, portföy için daha uygun hisseler seçildi."
+        },
+        {
+            "Symbol": "LITE",
+            "Reason": "Reddedildi. AI Analizi: Bugün için bu hisse hakkında önemli bir haber bulunmadığından, portföy için daha uygun hisseler seçildi."
+        },
+        {
+            "Symbol": "CIEN",
+            "Reason": "Reddedildi. AI Analizi: Bugün için bu hisse hakkında önemli bir haber bulunmadığından, portföy için daha uygun hisseler seçildi."
+        },
+        {
+            "Symbol": "TER",
+            "Reason": "Reddedildi. AI Analizi: Bugün için bu hisse hakkında önemli bir haber bulunmadığından, portföy için daha uygun hisseler seçildi."
+        },
+        {
+            "Symbol": "FIX",
+            "Reason": "Reddedildi. AI Analizi: Bugün için bu hisse hakkında önemli bir haber bulunmadığından, portföy için daha uygun hisseler seçildi."
+        },
+        {
+            "Symbol": "GOOG",
+            "Reason": "Reddedildi. AI Analizi: Bugün için bu hisse hakkında önemli bir haber bulunmadığından, portföy için daha uygun hisseler seçildi."
+        },
+        {
+            "Symbol": "AMD",
+            "Reason": "Reddedildi. AI Analizi: Bugün için bu hisse hakkında önemli bir haber bulunmadığından, portföy için daha uygun hisseler seçildi."
+        }
+    ],
+    "summary": {
+        "budget": 5000,
+        "spent": 4347.15,
+        "leftover": 652.8500000000004,
+        "strategy": "Top 15 Sharpe + DeepSeek AI Filtered",
+        "final_count": 5
+    }
+}
